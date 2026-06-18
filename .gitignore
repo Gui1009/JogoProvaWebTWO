@@ -1,0 +1,12 @@
+# Dependencias (se reinstalam com "npm install")
+node_modules/
+
+# ----- Parte de MULTIPLAYER / hospedagem (nao vai pro GitHub) -----
+1-INICIAR-JOGO.bat
+2-GERAR-LINK-AMIGO.bat
+
+# Logs e arquivos temporarios
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
